@@ -83,3 +83,7 @@ Inspired By
 Project Title: PhonePe Pulse – Data Visualization and Exploration
 Domain: FinTech
 Tool: Microsoft Power BI
+
+## Dashboard Preview
+
+![PhonePe Power BI Dashboard](Screenshot%202026-12-29%20220010.png)
